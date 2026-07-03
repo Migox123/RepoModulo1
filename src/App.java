@@ -1,5 +1,7 @@
 public class App {
     public static void main(String[] args) throws Exception {
         System.out.println("Hello, Miguel!");
+        Soutem.out.println("Hello, word!");
+        
     }
 }
